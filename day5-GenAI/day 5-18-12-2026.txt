@@ -1,0 +1,63 @@
+**Introduction to Gen AI and LangChain Framework**
+LLM---used for search Engine in AI model
+
+**Types of AI**
+1. ML and DL
+2. Generative AI
+
+**Types of LLM**
+1. LIM-large image model------generates Images from the text given or asked
+2. LVM-large vision model-----Generates Voice
+3. LAM-large audio model------generates audio type of data
+4. LLM-large language model---
+
+**LLM	Developed by	Popular application**
+
+1. GPT	OpenAI	ChatGPT
+2. Gemini	Google	Gemini
+3. Claude	Anthropic	Claude AI
+4. Llama	Meta	Meta AI
+5. DeepSeek	DeepSeek	DeepSeek Chat
+6. Grok	xAI	Grok
+7. Qwen	Alibaba	Qwen Chat
+8. Mistral	Mistral AI	Le Chat
+
+four important components to build an LLM Application
+1. language Framework---- to interact with llm
+2. LLM--(OpenAI/groq/Gemini/antropic/huggingface)--connects through API key
+3. User Query(question asked by User)
+4. Result(Output given by the llm)
+
+**Token**--particular amount of character from the input text or the information
+**Context Window**--A context window is the maximum number of tokens an LLM can process at a time, including input and output. It determines how much information the model can consider while generating a response.
+
+**Virtual Environment-**--A Virtual Environment is an isolated environment created for a Python project to manage its own libraries and dependencies separately from other projects.
+
+In simple words, it allows each project to have its own packages and versions without affecting other projects.
+Suppose you have two Python projects:
+- Project A requires TensorFlow version 2.
+- Project B requires TensorFlow version 3.
+Installing both versions globally may cause conflicts.
+
+Using virtual environments, each project can have its own TensorFlow version.
+
+Creating an Virtual Environment
+create a folder
+open vs code
+create a virtual environment
+ **python -m venv venv**
+Activate the virtual environment
+  .\venv\scripts\Activate.ps1
+create requirement.txt
+install packages like pandas, pip install pandas
+**pip install -r requirements.txt**
+verify the langchain installation
+
+Temperature is a parameter in Large Language Models (LLMs) that controls the randomness and creativity of the generated responses.
+
+result.response_metadata--gives only the metadata
+result.content---gives only the content
+
+prompts in gen ai
+list of tuples
+list of dictionary

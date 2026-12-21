@@ -1,0 +1,20 @@
+# Environment variables
+.env
+.env.*
+
+# Ignore virtual environments at all levels
+**/venv
+**/.venv
+**/env
+
+# Python packages and cache
+**/site-packages/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+**/.streamlit/secrets.toml
